@@ -11,6 +11,8 @@ sur la [fiche du projet](https://school.adriengras.fr/docs/coda/b1/php/evaluatio
 
 À compléter : votre sujet, tel qu'il a été validé, en deux phrases.
 
+**Élément principal** : À compléter, par exemple « la recette ». Les cases 5 à 9 sont corrigées sur lui.
+
 ## 2. Installer et lancer
 
 ```bash
