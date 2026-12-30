@@ -23,7 +23,7 @@ services:
       MYSQL_USER: projet
       MYSQL_PASSWORD: projetpassword
     ports:
-      - "3306:3306"
+      - "127.0.0.1:3306:3306" # MySQL, depuis votre machine seulement
     volumes:
       - mysql_data:/var/lib/mysql
     healthcheck:
@@ -34,7 +34,7 @@ services:
   adminer:
     image: adminer
     ports:
-      - "8081:8080" # Adminer : http://localhost:8081
+      - "127.0.0.1:8081:8080" # Adminer : http://localhost:8081
     environment:
       ADMINER_DEFAULT_SERVER: mysql
     depends_on:

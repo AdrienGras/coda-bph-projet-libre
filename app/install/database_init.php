@@ -43,12 +43,12 @@ class DatabaseInitializer
                 continue;
             }
             return self::SUCCESS_MESSAGE;
-        } catch (PDOException $e) {
+        } catch (PDOException | ValueError $e) { // ValueError : db.sql est vide
             return $this->error($e);
         }
     }
 
-    private function error(PDOException $e): string
+    private function error(Throwable $e): string
     {
         return self::ERROR_MESSAGE . ' : ' . htmlspecialchars($e->getMessage(), ENT_QUOTES);
     }
